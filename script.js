@@ -14,22 +14,20 @@ let targetBirthday = null;
 // In your script.js file
 const audioTracks = [
     {
-        title: "Happy Birthday Song",
-        artist: "Birthday Collection",
-        duration: "2:30",
-        src: "audio/22.mp3"  // Update this path
+        title: "main rang sharbaton ka",
+        artist: "love",
+        duration: "00:27",
+        src: "audio/music.mp3"  // Update this path
     },
     {
-        title: "Celebration Time",
-        artist: "Party Hits",
-        duration: "3:15",
-        src: "audio/23.mp3"  // Update this path
+        title: "tum se hi",
+        artist: "love",
+        duration: "1:19"
     },
     {
-        title: "Party Anthem",
-        artist: "Birthday Beats",
-        duration: "2:45",
-        src: "audio/24.mp3"  // Update this path
+        title: "sanam re",
+        artist: "love",
+        duration: "1:04"
     }
 ];
 
